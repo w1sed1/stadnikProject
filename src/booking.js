@@ -41,7 +41,9 @@ document.addEventListener("DOMContentLoaded", () => {
           renderTimeSlots(selectedDateInput.value);
         }
       }
-    } catch (error) {}
+    } catch (error) {
+      console.error(error);
+    }
   }
 
   function renderCalendar() {
