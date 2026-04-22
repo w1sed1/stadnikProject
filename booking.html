@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Запис на урок - TeachersTK32</title>
+    <link rel="stylesheet" href="/src/sass/base/style.scss" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <div class="header__logo">TeachersTK32</div>
+        <nav class="header__nav">
+          <a href="/index.html">Головна</a>
+          <a href="/booking.html" class="btn-primary">Записатися</a>
+        </nav>
+      </div>
+    </header>
+    <main class="booking-page">
+      <div class="container">
+        <div class="booking-wrapper">
+          <h2 class="booking-title">Бронювання заняття</h2>
+          <form id="booking-form" class="booking-form">
+            <div class="form-group">
+              <input type="text" id="name" placeholder="Ваше ім'я" required />
+            </div>
+            <div class="form-group">
+              <select id="subject" required>
+                <option value="" disabled selected>Оберіть предмет</option>
+                <option value="Англійська мова">Англійська мова</option>
+                <option value="Українська мова">Українська мова</option>
+                <option value="Математика">Математика</option>
+                <option value="Історія">Історія</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <select id="teacher" required disabled>
+                <option value="" disabled selected>
+                  Оберіть спочатку предмет
+                </option>
+              </select>
+            </div>
+
+            <div
+              class="calendar-section"
+              id="calendar-section"
+              style="display: none"
+            >
+              <h3>Квітень 2026</h3>
+              <div class="calendar-grid" id="calendar"></div>
+            </div>
+
+            <div class="time-section" id="time-section" style="display: none">
+              <h3>Оберіть час на <span id="selected-date-display"></span></h3>
+              <div class="time-slots" id="time-slots"></div>
+            </div>
+
+            <input type="hidden" id="selected-date" required />
+            <input type="hidden" id="selected-time" required />
+
+            <button type="submit" class="btn-submit" id="submit-btn" disabled>
+              Підтвердити запис
+            </button>
+            <p id="form-message" class="form-message"></p>
+          </form>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/src/booking.js"></script>
+  </body>
+</html>

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TeachersTK32</title>
+    <link rel="stylesheet" href="/src/sass/base/style.scss" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <div class="header__logo">TeachersTK32</div>
+        <nav class="header__nav">
+          <a href="/index.html">Головна</a>
+          <a href="/booking.html" class="btn-primary">Записатися</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1 class="hero__title">Знайди свого ідеального викладача</h1>
+          <p class="hero__subtitle">
+            Сучасна платформа для ефективного навчання
+          </p>
+        </div>
+      </section>
+      <section class="teachers">
+        <div class="container">
+          <div class="filters">
+            <input
+              type="text"
+              id="search-input"
+              placeholder="Пошук за ім'ям або предметом..."
+            />
+            <select id="subject-filter">
+              <option value="all">Всі предмети</option>
+              <option value="Англійська мова">Англійська мова</option>
+              <option value="Українська мова">Українська мова</option>
+              <option value="Математика">Математика</option>
+              <option value="Історія">Історія</option>
+            </select>
+          </div>
+
+          <div class="subject-group" data-subject="Англійська мова">
+            <h2 class="section-title">Англійська мова</h2>
+            <div class="teachers__grid">
+              <div
+                class="teacher-card card-blue"
+                data-name="Олена Вікторівна"
+                data-subject="Англійська мова"
+              >
+                <img
+                  src="https://i.pravatar.cc/150?img=5"
+                  alt="Олена Вікторівна"
+                  class="teacher-avatar"
+                />
+                <h3>Олена Вікторівна</h3>
+                <span class="badge">Онлайн</span>
+                <p class="bio">
+                  Сертифікований викладач CELTA. Проживала в Лондоні 5 років.
+                  Допоможе подолати мовний бар'єр та підготує до IELTS.
+                </p>
+                <div class="teacher-stats">
+                  <span class="price">₴450 / год</span>
+                  <span class="reviews">⭐ 4.9 (124 відгуки)</span>
+                </div>
+              </div>
+              <div
+                class="teacher-card card-blue"
+                data-name="Джон Сміт"
+                data-subject="Англійська мова"
+              >
+                <img
+                  src="https://i.pravatar.cc/150?img=11"
+                  alt="Джон Сміт"
+                  class="teacher-avatar"
+                />
+                <h3>Джон Сміт</h3>
+                <span class="badge">Офлайн</span>
+                <p class="bio">
+                  Носій мови з США. Спеціалізується на розмовній англійській,
+                  бізнес-лексиці та постановці американського акценту.
+                </p>
+                <div class="teacher-stats">
+                  <span class="price">₴600 / год</span>
+                  <span class="reviews">⭐ 4.8 (89 відгуків)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="subject-group" data-subject="Українська мова">
+            <h2 class="section-title">Українська мова</h2>
+            <div class="teachers__grid">
+              <div
+                class="teacher-card card-purple"
+                data-name="Марія Іванівна"
+                data-subject="Українська мова"
+              >
+                <img
+                  src="https://i.pravatar.cc/150?img=9"
+                  alt="Марія Іванівна"
+                  class="teacher-avatar"
+                />
+                <h3>Марія Іванівна</h3>
+                <span class="badge">Офлайн</span>
+                <p class="bio">
+                  Кандидат філологічних наук. Автор власних методик підготовки
+                  до НМТ. Гарантує глибоке розуміння граматики.
+                </p>
+                <div class="teacher-stats">
+                  <span class="price">₴350 / год</span>
+                  <span class="reviews">⭐ 5.0 (210 відгуків)</span>
+                </div>
+              </div>
+              <div
+                class="teacher-card card-purple"
+                data-name="Тарас Григорович"
+                data-subject="Українська мова"
+              >
+                <img
+                  src="https://i.pravatar.cc/150?img=8"
+                  alt="Тарас Григорович"
+                  class="teacher-avatar"
+                />
+                <h3>Тарас Григорович</h3>
+                <span class="badge">Гібрид</span>
+                <p class="bio">
+                  Молодий та креативний викладач. Використовує інтерактивні
+                  платформи та сучасну літературу для вивчення мови.
+                </p>
+                <div class="teacher-stats">
+                  <span class="price">₴300 / год</span>
+                  <span class="reviews">⭐ 4.7 (56 відгуків)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="subject-group" data-subject="Математика">
+            <h2 class="section-title">Математика</h2>
+            <div class="teachers__grid">
+              <div
+                class="teacher-card card-orange"
+                data-name="Олександр Петрович"
+                data-subject="Математика"
+              >
+                <img
+                  src="https://i.pravatar.cc/150?img=12"
+                  alt="Олександр Петрович"
+                  class="teacher-avatar"
+                />
+                <h3>Олександр Петрович</h3>
+                <span class="badge">Гібрид</span>
+                <p class="bio">
+                  Викладач вищої категорії з 20-річним стажем. Пояснює складні
+                  алгебраїчні концепції простими словами. Готує до олімпіад.
+                </p>
+                <div class="teacher-stats">
+                  <span class="price">₴400 / год</span>
+                  <span class="reviews">⭐ 4.9 (180 відгуків)</span>
+                </div>
+              </div>
+              <div
+                class="teacher-card card-orange"
+                data-name="Анна Сергіївна"
+                data-subject="Математика"
+              >
+                <img
+                  src="https://i.pravatar.cc/150?img=1"
+                  alt="Анна Сергіївна"
+                  class="teacher-avatar"
+                />
+                <h3>Анна Сергіївна</h3>
+                <span class="badge">Онлайн</span>
+                <p class="bio">
+                  Випускниця мехмату. Спеціалізується на ІТ-математиці, лінійній
+                  алгебрі та підготовці студентів до вступних іспитів.
+                </p>
+                <div class="teacher-stats">
+                  <span class="price">₴500 / год</span>
+                  <span class="reviews">⭐ 4.8 (95 відгуків)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="subject-group" data-subject="Історія">
+            <h2 class="section-title">Історія</h2>
+            <div class="teachers__grid">
+              <div
+                class="teacher-card card-green"
+                data-name="Ігор Васильович"
+                data-subject="Історія"
+              >
+                <img
+                  src="https://i.pravatar.cc/150?img=13"
+                  alt="Ігор Васильович"
+                  class="teacher-avatar"
+                />
+                <h3>Ігор Васильович</h3>
+                <span class="badge">Онлайн</span>
+                <p class="bio">
+                  Археолог та дослідник. Його уроки схожі на захоплюючі
+                  історичні подкасти. Робить акцент на розумінні
+                  причинно-наслідкових зв'язків.
+                </p>
+                <div class="teacher-stats">
+                  <span class="price">₴350 / год</span>
+                  <span class="reviews">⭐ 4.9 (140 відгуків)</span>
+                </div>
+              </div>
+              <div
+                class="teacher-card card-green"
+                data-name="Вікторія Андріївна"
+                data-subject="Історія"
+              >
+                <img
+                  src="https://i.pravatar.cc/150?img=28"
+                  alt="Вікторія Андріївна"
+                  class="teacher-avatar"
+                />
+                <h3>Вікторія Андріївна</h3>
+                <span class="badge">Гібрид</span>
+                <p class="bio">
+                  Експерт з підготовки до ЗНО/НМТ. Має структурований підхід,
+                  використовує мнемотехніки для запам'ятовування дат та діячів.
+                </p>
+                <div class="teacher-stats">
+                  <span class="price">₴300 / год</span>
+                  <span class="reviews">⭐ 4.6 (75 відгуків)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
